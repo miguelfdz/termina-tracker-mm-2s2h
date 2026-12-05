@@ -10,6 +10,8 @@ Termina Tracker es una herramienta independiente para partidas vanilla de **Majo
 
 Las [descargas de Windows y Nintendo Switch](https://github.com/miguelfdz/termina-tracker-mm-2s2h/releases/latest) incluyen la portada de Termina Tracker, un cielo violeta y gráficos propios para los checks. Los paquetes se distribuyen sin ROMs, recursos del juego ni partidas personales.
 
+Consulta los [iconos individuales del proyecto](switch/assets/icons/).
+
 - **Windows:** extrae el ZIP completo, abre `TerminaTracker.exe` y pulsa **O** para elegir un JSON. Pulsa **F2** o el botón **ES** para usar el español.
 - **Switch:** copia el NRO a `/switch/TerminaTracker/TerminaTracker.nro` de la SD y ábrelo desde Homebrew Menu. Pulsa **−** para cambiar de idioma.
 
