@@ -10,7 +10,7 @@ Termina Tracker is an independent fan utility for vanilla **Majora's Mask saves 
 
 ## Downloads
 
-Download the matching file from [GitHub Releases](https://github.com/miguelfdz/termina-tracker-public/releases/latest). The public builds use the supplied Termina Tracker cover, an original violet sky, and original in-app illustrations. They contain no game assets, ROMs, or personal saves.
+Download the matching file from [GitHub Releases](https://github.com/miguelfdz/termina-tracker-mm-2s2h/releases/latest). The public builds use the supplied Termina Tracker cover, an original violet sky, and original in-app illustrations. They contain no game assets, ROMs, or personal saves.
 
 | Platform | File | Installation |
 | --- | --- | --- |
