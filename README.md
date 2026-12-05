@@ -41,4 +41,10 @@ Browse the [individual project icons](switch/assets/icons/).
 
 See the [build guide](switch/README.md), [validation notes](VALIDATION.md), and source-backed [health](HEART_RULES.md) and [progress](PROGRESS_RULES.md) rules. For the command-line detector, run `cargo run --locked -- <save.json>`.
 
+## Why Rust?
+
+Termina Tracker started as a small Rust script. Rust lets us use typed save data and test the reward rules independently of the interface, including when the save is incomplete or conflicting.
+
+Windows and Nintendo Switch use the same Rust detector. The build compiles it to WebAssembly, translates it to C with `wasm2c`, and links the generated code into the SDL app on both platforms. See the [build guide](switch/README.md).
+
 [Third-party notices](THIRD_PARTY_NOTICES.txt) accompany the binaries.

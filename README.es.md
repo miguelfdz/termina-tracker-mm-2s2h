@@ -16,3 +16,9 @@ Consulta los [iconos individuales del proyecto](switch/assets/icons/).
 - **Switch:** copia el NRO a `/switch/TerminaTracker/TerminaTracker.nro` de la SD y ábrelo desde Homebrew Menu. Pulsa **−** para cambiar de idioma.
 
 El diario agrupa las piezas de corazón por zona y muestra contadores de progreso. Pulsa **Y** para ver también los checks recolectados y **X** para abrir una pista. Consulta la [guía de compilación](switch/README.md) y las [notas de validación](VALIDATION.md) en inglés.
+
+## ¿Por qué Rust?
+
+Termina Tracker empezó como un pequeño script en Rust. Rust nos permite representar los datos de la partida con tipos explícitos y probar las reglas de detección por separado de la interfaz, incluso cuando faltan datos o hay información contradictoria.
+
+Windows y Nintendo Switch usan el mismo detector en Rust. La compilación lo convierte a WebAssembly, lo traduce a C con `wasm2c` y enlaza el código generado con la app SDL en ambas plataformas. Consulta la [guía de compilación](switch/README.md).
