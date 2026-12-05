@@ -1,0 +1,113 @@
+ancient-castle-of-ikana-piece-of-heart|Acceso a la azotea, forma Deku y un arma a distancia.|deku-mask,woodfall-bow
+beneath-the-graveyard-piece-of-heart|Segunda noche, Sombrero del Capitán, Lente de la Verdad y una bomba.|captains-hat,lens-icon,bomb-icon
+clock-town-east-honey-darling-all-days|Los tres días del mismo ciclo. Lleva Bombchus, bombas y arco.|bombchu-icon,bomb-icon,woodfall-bow
+clock-town-east-shooting-gallery-perfect-score|Puntuación perfecta. Si te dan primero el carcaj, vuelve a ganar.|quiver-icon
+clock-town-east-treasure-chest-game-goron|Entra en forma Goron.|goron-mask
+clock-town-north-tree-piece-of-heart|Alcanza las plataformas junto al tobogán de Ciudad Reloj Norte.|
+clock-town-postbox|Sombrero del Cartero.|postmans-hat
+clock-town-south-platform-piece-of-heart|Lágrima de Luna para liberar la flor Deku.|moons-tear-icon
+clock-town-west-bank-piece-of-heart|5 000 rupias depositadas en el banco.|bank-wallet
+clock-town-west-postman-minigame|El Cartero debe estar entrenando. Capucha de Conejo opcional.|bunny-hood
+clock-town-west-sisters-piece-of-heart|De noche, cuando ensayan las hermanas. Máscara de Kamaro.|kamaros-mask
+deku-palace-piece-of-heart|Acceso al jardín interior izquierdo del Palacio Deku.|
+deku-playground-all-days|Forma Deku y una victoria cada día del mismo ciclo.|deku-mask
+doggy-racetrack-piece-of-heart|Gana al menos 150 rupias en una carrera. Máscara de la Verdad opcional.|mask-of-truth
+goron-village-piece-of-heart|Escritura del pantano y forma Deku.|deku-mask
+great-bay-coast-fisherman-minigame|Gyorg derrotado y Hookshot.|great-bay-temple-boss-heart-container,hookshot-icon
+great-bay-coast-marine-lab-fish-piece-of-heart|Peces pequeños en botellas.|beaver-race-bottle
+great-bay-coast-piece-of-heart|Judía mágica, agua y Hookshot para el espantapájaros.|beans-icon,hookshot-icon
+great-bay-temple-boss-heart-container|Derrota a Gyorg y recoge el contenedor en la arena.|great-bay-temple-boss-heart-container
+ikana-canyon-ghost-hut-piece-of-heart|Paga la entrada y derrota a las cuatro hermanas Poe a tiempo.|
+ikana-canyon-scrub-piece-of-heart|Escritura del océano. Forma Zora para el intercambio y Deku para saltar.|zora-mask,deku-mask
+keaton-quiz-piece-of-heart|Máscara de Keaton y un grupo de hierba que se mueve.|keaton-mask
+mayors-office-piece-of-heart|Couple’s Mask y la reunión del alcalde en curso.|couples-mask
+moon-trial-deku-piece-of-heart|Acceso a la Luna y a la prueba de Odolwa. Forma Deku.|woodfall-temple-boss-container,deku-mask
+moon-trial-goron-piece-of-heart|Acceso a la prueba de Goht. Forma Goron y magia para rodar.|snowhead-temple-boss-heart-container,goron-mask
+moon-trial-link-piece-of-heart|Acceso a la prueba de Twinmold. Hookshot, arco y Bombchus.|hookshot-icon,woodfall-bow,bombchu-icon
+moon-trial-zora-piece-of-heart|Acceso a la Luna y a la prueba de Gyorg. Forma Zora.|great-bay-temple-boss-heart-container,zora-mask
+mountain-village-frog-choir|Goht derrotado y máscara de Don Gero.|snowhead-temple-boss-heart-container,don-geros-mask
+ocean-spider-house-chest-piece-of-heart|Arco del Héroe para las máscaras de colores. El Sombrero del Capitán es opcional y permite preguntar el orden.|woodfall-bow,captains-hat
+path-to-snowhead-piece-of-heart|Lente de la Verdad, espantapájaros y Hookshot.|lens-icon,hookshot-icon
+pinnacle-rock-reunite-seahorse|Caballito de mar de Great Bay Coast y acceso a Pinnacle Rock.|
+pirate-fortress-interior-sewers-piece-of-heart|Acceso a los canales interiores de la Fortaleza Pirata.|
+road-to-southern-swamp-piece-of-heart|Encuentra el árbol con enredaderas del camino al pantano.|
+secret-shrine-piece-of-heart-chest|Acceso al Secret Shrine de Ikana. Supera sus cuatro combates.|
+snowhead-temple-boss-heart-container|Derrota a Goht y recoge el contenedor en la arena.|snowhead-temple-boss-heart-container
+southern-swamp-piece-of-heart|Escritura de Ciudad Reloj y forma Deku.|deku-mask
+stock-pot-inn-grandma-long-story|All-Night Mask y acceso a la abuela de Anju.|all-night-mask
+stock-pot-inn-grandma-short-story|All-Night Mask y acceso a la abuela de Anju.|all-night-mask
+stock-pot-inn-toilet-hand|Pasada la medianoche. Lleva un papel, como una escritura.|
+stone-tower-temple-inverted-boss-heart-container|Derrota a Twinmold en el templo invertido y recoge el contenedor.|stone-tower-temple-inverted-boss-heart-container
+swamp-shooting-gallery-perfect-score|Resultado perfecto. Si el premio es el carcaj, vuelve a ganar.|quiver-icon
+swordsman-school-piece-of-heart|Curso experto y 30 puntos con ataques en salto.|
+termina-field-bio-baba-grotto|Acceso a la gruta y forma Zora para sumergirte.|zora-mask
+termina-field-dodongo-grotto-chest|Gruta de la zona nevada. Derrota a los dos Dodongos.|
+termina-field-gossip-stone-grotto|Una canción racial y la forma correspondiente para las cuatro grutas.|ocarina-icon
+termina-field-grotto-scrub|Ubica al Deku con el telescopio y lleva rupias para negociar.|
+termina-field-peahat-grotto-chest|Encuentra al Peahat cuando esté activo y derrótalo.|
+tourist-information-archery|Koume rescatada y Odolwa derrotado.|woodfall-temple-boss-container
+tourist-information-good-photo|Cámara y una foto del Rey Deku o Tingle.|pictograph-icon
+twin-islands-underwater-chest-heart-piece|Goht derrotado y forma Zora.|snowhead-temple-boss-heart-container,zora-mask
+woodfall-piece-of-heart-chest|Acceso a Woodfall. Usa las flores Deku alrededor de la cuenca.|deku-mask
+woodfall-temple-boss-container|Derrota a Odolwa y recoge el contenedor en la arena.|woodfall-temple-boss-container
+zora-cape-waterfall-piece-of-heart|Forma Zora para sumergirte al pie de la cascada.|zora-mask
+zora-hall-evans-piece-of-heart|Instrumento. Forma Zora con Japas y Link humano con Evan.|zora-mask,ocarina-icon
+zora-hall-scrub-piece-of-heart|Escritura de la montaña. Forma Goron para el intercambio y Deku para saltar.|goron-mask,deku-mask
+beaver-brothers-race|Forma Zora y las primeras carreras ya ganadas para la botella.|zora-mask,beaver-race-bottle
+sonata-of-awakening|Llega al mono prisionero y saca el instrumento en forma Deku.|deku-mask,ocarina-icon
+goron-lullaby|Descongela al anciano. Aprende la introducción en forma Goron.|goron-mask,ocarina-icon
+new-wave-bossa-nova|Siete huevos Zora en el laboratorio y forma Zora para aprenderla.|zora-mask,ocarina-icon
+elegy-of-emptiness|Derrota a Igos du Ikana y sus guardias.|
+oath-to-order|Derrota a un jefe de templo y usa el portal.|
+song-of-time|Noche final del primer ciclo. Burbuja Deku para recuperar la ocarina.|deku-mask,ocarina-icon
+song-of-healing|Reinicia el primer ciclo y vuelve con el Vendedor de Máscaras.|ocarina-icon
+eponas-song|Primer día en el Rancho Romani. Barril de Pólvora si la entrada está cerrada.|powder-keg-icon
+song-of-soaring|Acceso a la ruta elevada hacia Woodfall por las flores Deku.|deku-mask
+song-of-storms|Primera noche y Sombrero del Capitán para abrir la tumba.|captains-hat
+postmans-hat|Noche final y carta de prioridad para Madame Aroma.|
+all-night-mask|Detén el robo la primera noche. Lleva 500 rupias la noche final.|bank-wallet
+blast-mask|Salva a la anciana del robo en Ciudad Reloj Norte la primera noche.|
+stone-mask|Lente de la Verdad y una poción roja o azul.|lens-icon,kotakes-bottle
+great-fairys-mask|Hada perdida de Ciudad Reloj y forma humana al llegar a la fuente.|stray-fairy-icon
+deku-mask|Tras el primer reinicio, aprende Song of Healing.|ocarina-icon
+keaton-mask|Entrega el colgante a Anju y visita el escondite de Kafei el último día.|
+bremen-mask|Encuentra a Guru-Guru de noche en el Lavadero.|
+bunny-hood|Bremen Mask y acceso al gallinero del Rancho Romani.|bremen-mask
+don-geros-mask|Enciende las antorchas del santuario y consigue la roca de comida.|
+mask-of-scents|Devuelve a la princesa al Palacio Deku para entrar al santuario.|
+goron-mask|Lente de la Verdad y Song of Healing.|lens-icon,ocarina-icon
+romanis-mask|Defiende el rancho la primera noche y escolta a Cremia el segundo día.|
+circus-leaders-mask|Romani’s Mask y acceso nocturno al Milk Bar. Usa las cuatro formas.|romanis-mask,ocarina-icon
+kafeis-mask|Visita a Madame Aroma en la residencia del alcalde el primer día.|
+couples-mask|Completa la cadena de Anju y Kafei, incluida la recuperación de la Sun’s Mask.|
+mask-of-truth|30 fichas de Swamp Spider House en un ciclo.|skull-token-icon
+zora-mask|Rescata a Mikau y toca Song of Healing.|ocarina-icon
+kamaros-mask|Busca a Kamaro de noche y toca Song of Healing.|ocarina-icon
+gibdo-mask|Song of Storms para restaurar el río y Song of Healing para el padre de Pamela.|ocarina-icon
+garos-mask|Epona para competir contra los hermanos Gorman.|
+captains-hat|Sonata of Awakening para despertar a Skull Keeta.|ocarina-icon
+giants-mask|Acceso al Stone Tower Temple invertido. Derrota al Eyegore.|
+fierce-deitys-mask|Otras 23 máscaras, acceso a la Luna y las cuatro pruebas completadas.|
+kotakes-bottle|Localiza a Koume herida antes de hablar con Kotake.|
+romanis-bottle|Primer día en el rancho. Completa el entrenamiento y defiende el granero de madrugada.|
+beaver-race-bottle|Forma Zora y acceso a las carreras de los castores.|zora-mask
+goron-race-bottle|Goht derrotado y Barril de Pólvora para abrir la pista.|snowhead-temple-boss-heart-container,powder-keg-icon
+madame-aromas-bottle|Noche final, carta de prioridad, máscara de Kafei y Romani’s Mask.|kafeis-mask,romanis-mask
+dampes-bottle|Última noche y Sombrero del Capitán.|captains-hat
+woodfall-bow|Acceso al Woodfall Temple. Derrota al Dinolfos que guarda el arco.|
+swamp-gallery-quiver|Supera el récord de tiro en la galería del Pantano.|
+town-gallery-quiver|Supera el récord de la galería de Ciudad Reloj Este.|
+bank-wallet|Al menos 200 rupias depositadas en el banco.|
+bomb-bag-20|Lleva rupias a la tienda de bombas de Ciudad Reloj Oeste.|
+bomb-bag-30|Salva a la anciana la primera noche o busca la bolsa en Curiosity Shop la noche final.|
+bomb-bag-40|Bolsa de 30 bombas, forma Goron y 200 rupias.|bomb-bag-30,goron-mask
+gilded-sword|Montaña descongelada. Razor Sword y polvo de oro antes del último día.|razor-sword-icon,goron-race-bottle
+mirror-shield|Objetos para los Gibdos y acceso a la última sala del pozo.|
+clock-town-fairy-magic|Hada perdida de Ciudad Reloj y forma Deku.|stray-fairy-icon,deku-mask
+clock-town-fairy-mask|Hada perdida de Ciudad Reloj y forma humana.|stray-fairy-icon
+woodfall-fairy-spin|15 hadas perdidas de Woodfall en el mismo ciclo.|stray-fairy-icon
+snowhead-fairy-magic|15 hadas perdidas de Snowhead antes de reiniciar el ciclo.|stray-fairy-icon
+great-bay-fairy-defense|15 hadas perdidas de Great Bay y Hookshot para llegar a la fuente.|stray-fairy-icon,hookshot-icon
+ikana-fairy-sword|15 hadas de Stone Tower, incluidas las del templo invertido.|stray-fairy-icon
+swamp-spider-house-reward|Botella vacía, Máscara Deku, Sonata del Despertar y fuego para la entrada. Lleva Hookshot o prepara 2 judías mágicas, agua y algo para romper la roca. Para los panales, usa arco o burbujas Deku.|kotakes-bottle,deku-mask,hookshot-icon
+ocean-spider-house-wallet|Bomba o Máscara Explosiva, Hookshot, Máscara Goron, Arco del Héroe y Flechas de Fuego con magia. Reúne las 30 fichas y cobra el primer día.|hookshot-icon,woodfall-bow,goron-mask

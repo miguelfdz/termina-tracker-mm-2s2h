@@ -1,0 +1,45 @@
+ancient-castle-of-ikana-piece-of-heart|deku-mask=Máscara Deku|?=Acceso a la azotea y un arma a distancia
+beneath-the-graveyard-piece-of-heart|captains-hat=Sombrero del Capitán|?=Segunda noche|?=Lente de la Verdad y una bomba disponible
+clock-town-east-treasure-chest-game-goron|goron-mask=Máscara Goron
+clock-town-postbox|postmans-hat=Sombrero del Cartero
+clock-town-west-sisters-piece-of-heart|kamaros-mask=Máscara de Kamaro|?=Ensayo nocturno de las hermanas Rosa
+deku-playground-all-days|deku-mask=Máscara Deku|?=Una victoria cada día del mismo ciclo
+goron-village-piece-of-heart|deku-mask=Máscara Deku|?=Escritura del pantano
+ikana-canyon-scrub-piece-of-heart|zora-mask=Máscara Zora|deku-mask=Máscara Deku|?=Escritura del océano
+keaton-quiz-piece-of-heart|keaton-mask=Máscara de Keaton|?=Grupo de hierba que se mueve
+mayors-office-piece-of-heart|couples-mask=Couple’s Mask|?=Reunión del alcalde en curso
+moon-trial-deku-piece-of-heart|deku-mask=Máscara Deku|?=Acceso a la prueba de Odolwa en la Luna
+moon-trial-goron-piece-of-heart|goron-mask=Máscara Goron|?=Acceso a la prueba de Goht y magia para rodar
+moon-trial-zora-piece-of-heart|zora-mask=Máscara Zora|?=Acceso a la prueba de Gyorg en la Luna
+mountain-village-frog-choir|don-geros-mask=Máscara de Don Gero|?=Goht derrotado en este ciclo
+ocean-spider-house-chest-piece-of-heart|woodfall-bow=Arco del Héroe para las máscaras
+southern-swamp-piece-of-heart|deku-mask=Máscara Deku|?=Escritura de Ciudad Reloj
+stock-pot-inn-grandma-long-story|all-night-mask=All-Night Mask|?=Acceso a la abuela de Anju
+stock-pot-inn-grandma-short-story|all-night-mask=All-Night Mask|?=Acceso a la abuela de Anju
+termina-field-bio-baba-grotto|zora-mask=Máscara Zora|?=Acceso a la gruta
+twin-islands-underwater-chest-heart-piece|zora-mask=Máscara Zora|?=Goht derrotado en este ciclo
+woodfall-piece-of-heart-chest|deku-mask=Máscara Deku|?=Acceso a Woodfall
+zora-cape-waterfall-piece-of-heart|zora-mask=Máscara Zora
+zora-hall-evans-piece-of-heart|zora-mask=Máscara Zora|?=Instrumento y melodía de Mikau
+zora-hall-scrub-piece-of-heart|goron-mask=Máscara Goron|deku-mask=Máscara Deku|?=Escritura de la montaña
+beaver-brothers-race|zora-mask=Máscara Zora|beaver-race-bottle=Botella de Beaver Brothers
+sonata-of-awakening|deku-mask=Máscara Deku|?=Acceso al mono prisionero y al instrumento
+goron-lullaby|goron-mask=Máscara Goron|?=Anciano descongelado e introducción aprendida
+new-wave-bossa-nova|zora-mask=Máscara Zora|?=Siete huevos Zora depositados en el laboratorio
+song-of-storms|captains-hat=Sombrero del Capitán|?=Primera noche
+all-night-mask|rupees:500=500 rupias en la cartera|?=Detén el robo la primera noche y visita la tienda la noche final
+bunny-hood|bremen-mask=Bremen Mask|?=Acceso al gallinero del Rancho Romani
+goron-mask|song-of-healing=Song of Healing|?=Lente de la Verdad
+circus-leaders-mask|romanis-mask=Romani’s Mask|deku-mask=Máscara Deku|goron-mask=Máscara Goron|zora-mask=Máscara Zora|?=Acceso nocturno al Milk Bar
+zora-mask|song-of-healing=Song of Healing|?=Rescata a Mikau
+kamaros-mask|song-of-healing=Song of Healing|?=Encuentra a Kamaro de noche
+gibdo-mask|song-of-storms=Song of Storms|song-of-healing=Song of Healing
+garos-mask|eponas-song=Epona’s Song|?=Epona disponible para competir
+captains-hat|sonata-of-awakening=Sonata of Awakening
+beaver-race-bottle|zora-mask=Máscara Zora|?=Acceso a las carreras de los castores
+madame-aromas-bottle|kafeis-mask=Máscara de Kafei|romanis-mask=Romani’s Mask|?=Carta de prioridad y noche final
+dampes-bottle|captains-hat=Sombrero del Capitán|?=Última noche
+bomb-bag-40|bomb-bag-30=Bolsa de 30 bombas|goron-mask=Máscara Goron|rupees:200=200 rupias en la cartera
+clock-town-fairy-magic|?=Hada perdida de Ciudad Reloj y forma Deku
+swamp-spider-house-reward|?=Palo Deku encendido o Flechas de Fuego para la entrada|?=Una botella para insectos (hay dentro)|deku-mask=Máscara Deku para usar las flores|sonata-of-awakening=Sonata del Despertar|?=Arco del Héroe o burbujas Deku para los panales|?=Hookshot o 2 judías mágicas con agua de manantial|?=Bomba, Máscara Explosiva o Máscara Goron para la roca de la ruta con judías
+ocean-spider-house-wallet|?=Bomba o Máscara Explosiva para la entrada|?=Hookshot para la reja, los retratos y las fichas altas|?=Arco del Héroe y Flechas de Fuego con magia para las telarañas altas|goron-mask=Máscara Goron para la mesa y la rampa|?=Reúne las 30 fichas y cobra el primer día

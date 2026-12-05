@@ -1,0 +1,42 @@
+<p align="center">
+  <img src="switch/assets/TerminaTracker.jpg" width="160" height="160" alt="Termina Tracker icon with an open journal and a checkmark">
+</p>
+
+# Termina Tracker
+
+English · [Español](README.es.md)
+
+Termina Tracker is an independent fan utility for vanilla **Majora's Mask saves from 2Ship2Harkinian**. It reads `2S2H_SAVE` v7 JSON files in read-only mode and shows what you have collected, what is missing, and what the save cannot confirm. It runs on Windows x64 and Nintendo Switch. English is the startup language, and Spanish is available in the app.
+
+## Downloads
+
+Download the matching file from [GitHub Releases](https://github.com/miguelfdz/termina-tracker-public/releases/latest). The public builds use an original journal icon and built-in line-art symbols. They contain no game assets, ROMs, or personal saves.
+
+| Platform | File | Installation |
+| --- | --- | --- |
+| Windows x64 | `TerminaTracker-Windows-x64.zip` | Extract the whole archive and run `TerminaTracker.exe`. Press **O** to open a save JSON or drag a file or folder into the window. |
+| Nintendo Switch | `TerminaTracker.nro` | Copy it to `/switch/TerminaTracker/TerminaTracker.nro` on your SD card and launch it from Homebrew Menu. The picker searches under `/switch`. |
+
+## Progress journal
+
+- Tracks 52 Pieces of Heart, four boss Heart Containers, and 57 checks for songs, masks, bottles, equipment, Great Fairies, and Spider Houses.
+- Groups Pieces of Heart by region, with a suggested order and color-coded counts.
+- Uses ✓ for collected, red × for missing, and ? for unknown. Collected checks are hidden by default.
+- Shows optional hints, including equipment requirements and steps. The tracker evaluates the new-cycle and owl snapshots separately and reports which one it used.
+
+| Action | Windows | Switch |
+| --- | --- | --- |
+| Select a save or check | ↑ / ↓ | ↑ / ↓ or stick |
+| Open the selected save | Enter | A |
+| Open a save by path | O or drag and drop | Y in the picker |
+| Rescan for saves | F5 | X in the picker |
+| Change journal category | ← / → | L / R |
+| Switch language | F2 or ES / EN | Minus (−) |
+| Show or hide collected checks | Y | Y |
+| Show or hide a hint | X | X |
+| Scroll a long hint | PgUp / PgDn | ZL / ZR |
+| Return to the save picker | Esc | B |
+
+See the [build guide](switch/README.md), [validation notes](VALIDATION.md), and source-backed [health](HEART_RULES.md) and [progress](PROGRESS_RULES.md) rules. For the command-line detector, run `cargo run --locked -- <save.json>`.
+
+[Third-party notices](THIRD_PARTY_NOTICES.txt) accompany the binaries.

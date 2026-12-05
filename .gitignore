@@ -1,0 +1,8 @@
+/target/
+/switch/target/
+/switch/build/
+/switch/dist/
+/switch/TerminaTracker.lst
+/test-save-files/
+/2ship-build-switch/
+*.lnk
