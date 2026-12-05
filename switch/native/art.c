@@ -4,15 +4,17 @@
 #include <stdio.h>
 #include <string.h>
 
-enum { SHEET_WIDTH = 252, SHEET_HEIGHT = 1722, CELL = 42, REWARD_CELL = 64, REWARD_COLUMNS = 5 };
+enum { SHEET_WIDTH = 252, CELL = 42, LEGACY_SHEET_HEIGHT = 1722,
+       SHEET_HEIGHT = LEGACY_SHEET_HEIGHT + CELL, REWARD_CELL = 64, REWARD_COLUMNS = 5 };
 #ifndef _WIN32
 static const char *default_art_folder = "sdmc:/switch/TerminaTracker";
 #endif
 static SDL_Texture *sheet, *reward_sheet, *rupee, *background, *hint_image;
+static bool has_dampe_tile;
 static const char *app_executable;
 static char hint_id[128];
 
-// Coordinates only. SDL reads the user-supplied Item Icons PNG at launch.
+// Coordinates into the bundled or locally overridden item atlas.
 typedef struct { const char *id; int x, y; } Sprite;
 
 static const char *reward_icons[] = {
@@ -104,7 +106,8 @@ static SDL_Texture *load_png(SDL_Renderer *renderer, const char *path, int width
         uint32_t w = be32(header + 16), h = be32(header + 20);
         valid = w > 0 && w <= 2048 && h > 0 && h <= 2048
             && (width == 0 || w == (uint32_t)width)
-            && (height == 0 || h == (uint32_t)height)
+            && (height == 0 || h == (uint32_t)height
+                || (height == SHEET_HEIGHT && h == LEGACY_SHEET_HEIGHT))
             && SDL_RWseek(file, 0, RW_SEEK_SET) == 0;
     }
     SDL_Surface *surface = valid ? IMG_LoadPNG_RW(file) : NULL;
@@ -160,9 +163,13 @@ bool load_art(SDL_Renderer *renderer, const char *executable) {
     unload_art();
     app_executable = executable;
     sheet = load_app_png(renderer, executable, "item-icons.png", SHEET_WIDTH, SHEET_HEIGHT);
+    int sheet_height;
+    has_dampe_tile = sheet != NULL && SDL_QueryTexture(sheet, NULL, NULL, NULL, &sheet_height) == 0
+        && sheet_height == SHEET_HEIGHT;
     reward_sheet = load_app_png(renderer, executable, "reward-icons.png", REWARD_COLUMNS * REWARD_CELL, 3 * REWARD_CELL);
     if (reward_sheet != NULL) SDL_SetTextureScaleMode(reward_sheet, SDL_ScaleModeNearest);
     rupee = load_app_png(renderer, executable, "rupee.png", 341, 341);
+    if (rupee != NULL) SDL_SetTextureScaleMode(rupee, SDL_ScaleModeNearest);
     background = load_app_png(renderer, executable, "background.png", 0, 0);
     return sheet != NULL;
 }
@@ -205,6 +212,7 @@ bool draw_tinted_item_art(SDL_Renderer *renderer, const char *key, int x, int y,
     for (size_t i = 0; i < sizeof(sprites) / sizeof(sprites[0]); ++i) {
         if (strcmp(key, sprites[i].id) != 0) continue;
         SDL_Rect source = {sprites[i].x, sprites[i].y, CELL, CELL};
+        if (has_dampe_tile && strcmp(key, "dampes-bottle") == 0) source.y = LEGACY_SHEET_HEIGHT;
         SDL_SetTextureColorMod(sheet, tint.r, tint.g, tint.b);
         return SDL_RenderCopy(renderer, sheet, &source, &destination) == 0;
     }

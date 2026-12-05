@@ -5,7 +5,7 @@ From the repository root, install the Rust target and run the build with Docker 
     rustup target add wasm32-unknown-unknown
     .\switch\build.ps1 -WabtRoot 'C:\path\wabt-1.0.39' -Windows
 
-The devkitPro image supplies the Nintendo Switch toolchain. The optional `-Windows` flag builds the shared SDL interface with MinGW-w64 and adds the required SDL libraries. Both packages bundle the original violet sky and icons from `switch/assets/public-art`. To regenerate the artwork, run `python switch/assets/build_public_art.py` with Pillow installed. The sky and public icon set use geometry and seeded noise. The four original custom fairy upgrades come from `switch/assets/fairy-upgrades.png`.
+The devkitPro image supplies the Nintendo Switch toolchain. The optional `-Windows` flag builds the shared SDL interface with MinGW-w64 and adds the required SDL libraries. Both packages bundle the original violet sky and icons from `switch/assets/public-art`. To regenerate the artwork, run `python -B switch/assets/build_public_art.py` with Pillow installed. Item, song, bottle, and mask illustrations are packed from the project’s `redesign-icons.png`, `song-redesigns.png`, `bottle-redesigns.png`, and `mask-redesigns.png` sheets in `switch/assets`. The sky uses seeded noise, the green rupee uses hand-drawn pixel facets, and the four custom Great Fairy upgrade icons come from `switch/assets/fairy-upgrades.png`.
 
 - Switch output: `switch/dist/TerminaTracker.nro`
 - Windows output: `switch/dist/TerminaTracker-Windows-x64.zip`
@@ -18,7 +18,7 @@ For a local appearance override, place the PNG files in an `art/` folder beside 
 
 | File | Size |
 | --- | --- |
-| `item-icons.png` | 252 × 1722 |
+| `item-icons.png` | 252 × 1764 (legacy 252 × 1722 also supported) |
 | `reward-icons.png` | 320 × 192 |
 | `rupee.png` | 341 × 341 |
 | `background.png` | Up to 2048 × 2048 |

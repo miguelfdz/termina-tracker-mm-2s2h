@@ -2,7 +2,7 @@ include $(DEVKITPRO)/libnx/switch_rules
 
 APP_TITLE := Termina Tracker
 APP_AUTHOR := miguelfdz
-APP_VERSION := 0.4.2
+APP_VERSION := 0.4.3
 OUTPUT := dist/TerminaTracker
 
 ARCH := -march=armv8-a+crc+crypto -mtune=cortex-a57 -mtp=soft -fPIE
