@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="switch/assets/TerminaTracker.jpg" width="160" height="160" alt="Termina Tracker icon with an open journal and a checkmark">
+  <img src="switch/assets/TerminaTracker.jpg" width="180" height="180" alt="Termina Tracker cover with an open journal, Majora’s Mask, and a gold border">
 </p>
 
 # Termina Tracker
@@ -10,7 +10,7 @@ Termina Tracker is an independent fan utility for vanilla **Majora's Mask saves 
 
 ## Downloads
 
-Download the matching file from [GitHub Releases](https://github.com/miguelfdz/termina-tracker-public/releases/latest). The public builds use an original journal icon and built-in line-art symbols. They contain no game assets, ROMs, or personal saves.
+Download the matching file from [GitHub Releases](https://github.com/miguelfdz/termina-tracker-public/releases/latest). The public builds use the supplied Termina Tracker cover, an original violet sky, and original in-app illustrations. They contain no game assets, ROMs, or personal saves.
 
 | Platform | File | Installation |
 | --- | --- | --- |

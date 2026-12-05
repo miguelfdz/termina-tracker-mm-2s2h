@@ -35,4 +35,5 @@ done
     -lSDL2_image -lSDL2_ttf -lSDL2 -lcomdlg32 -lshell32 -o "$out/TerminaTracker.exe"
 
 cp assets/TerminaTracker.jpg "$out/"
+cp assets/public-art/{background,item-icons,reward-icons,rupee}.png "$out/"
 cp ../THIRD_PARTY_NOTICES.txt "$out/licenses/"

@@ -144,9 +144,15 @@ static SDL_Texture *load_local_png(SDL_Renderer *renderer, const char *executabl
 
 static SDL_Texture *load_app_png(SDL_Renderer *renderer, const char *executable,
                                  const char *name, int width, int height) {
+    // A local art pack can override the original artwork shipped with the app.
+    char optional[64];
+    snprintf(optional, sizeof(optional), "art/%s", name);
+    SDL_Texture *texture = load_local_png(renderer, executable, optional, width, height);
+    if (texture != NULL) return texture;
+
     char embedded[64];
     snprintf(embedded, sizeof(embedded), "romfs:/%s", name);
-    SDL_Texture *texture = load_png(renderer, embedded, width, height);
+    texture = load_png(renderer, embedded, width, height);
     return texture != NULL ? texture : load_local_png(renderer, executable, name, width, height);
 }
 

@@ -46,7 +46,7 @@ if ($Windows) {
     if ($LASTEXITCODE -ne 0) { throw 'Windows build failed.' }
     $windowsZip = Join-Path $PSScriptRoot 'dist/TerminaTracker-Windows-x64.zip'
     $windowsDir = Join-Path $PSScriptRoot 'dist/windows-x64'
-    $packageFiles = 'TerminaTracker.exe', 'TerminaTracker.jpg', 'SDL2.dll', 'SDL2_image.dll', 'SDL2_ttf.dll', 'licenses'
+    $packageFiles = 'TerminaTracker.exe', 'TerminaTracker.jpg', 'SDL2.dll', 'SDL2_image.dll', 'SDL2_ttf.dll', 'background.png', 'item-icons.png', 'reward-icons.png', 'rupee.png', 'licenses'
     $packagePaths = $packageFiles | ForEach-Object { Join-Path $windowsDir $_ }
     Compress-Archive -LiteralPath $packagePaths -DestinationPath $windowsZip -Force
     Write-Output $windowsZip

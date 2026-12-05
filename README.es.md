@@ -1,10 +1,14 @@
+<p align="center">
+  <img src="switch/assets/TerminaTracker.jpg" width="180" height="180" alt="Portada de Termina Tracker con un diario abierto, la máscara de Majora y un marco dorado">
+</p>
+
 # Termina Tracker
 
 [English](README.md) · Español
 
 Termina Tracker es una herramienta independiente para partidas vanilla de **Majora's Mask en 2Ship2Harkinian**. Lee archivos JSON `2S2H_SAVE` v7 en modo de solo lectura y muestra qué recompensas están recolectadas, pendientes o indeterminadas.
 
-Las [descargas de Windows y Nintendo Switch](https://github.com/miguelfdz/termina-tracker-public/releases/latest) incluyen un icono original y símbolos propios. Los paquetes se distribuyen sin ROMs, recursos del juego ni partidas personales.
+Las [descargas de Windows y Nintendo Switch](https://github.com/miguelfdz/termina-tracker-public/releases/latest) incluyen la portada de Termina Tracker, un cielo violeta y gráficos propios para los checks. Los paquetes se distribuyen sin ROMs, recursos del juego ni partidas personales.
 
 - **Windows:** extrae el ZIP completo, abre `TerminaTracker.exe` y pulsa **O** para elegir un JSON. Pulsa **F2** o el botón **ES** para usar el español.
 - **Switch:** copia el NRO a `/switch/TerminaTracker/TerminaTracker.nro` de la SD y ábrelo desde Homebrew Menu. Pulsa **−** para cambiar de idioma.

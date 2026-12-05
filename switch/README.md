@@ -5,12 +5,23 @@ From the repository root, install the Rust target and run the build with Docker 
     rustup target add wasm32-unknown-unknown
     .\switch\build.ps1 -WabtRoot 'C:\path\wabt-1.0.39' -Windows
 
-The devkitPro image supplies the Nintendo Switch toolchain. The optional `-Windows` flag builds the shared SDL interface with MinGW-w64 and adds the required SDL libraries. Both packages use built-in line art and the original project icon.
+The devkitPro image supplies the Nintendo Switch toolchain. The optional `-Windows` flag builds the shared SDL interface with MinGW-w64 and adds the required SDL libraries. Both packages bundle the original violet sky and icons from `switch/assets/public-art`. To regenerate the artwork, run `python switch/assets/build_public_art.py` with Pillow installed. The sky and public icon set use geometry and seeded noise. The four original custom fairy upgrades come from `switch/assets/fairy-upgrades.png`.
 
 - Switch output: `switch/dist/TerminaTracker.nro`
 - Windows output: `switch/dist/TerminaTracker-Windows-x64.zip`
 
 The app uses the system font. The Rust detector compiles to WebAssembly, which wasm2c converts to C for both builds. A game installation is unnecessary to build or run the tracker.
+
+## Optional local artwork
+
+For a local appearance override, place the PNG files in an `art/` folder beside the EXE or NRO. The tracker reads them at startup and uses the bundled original artwork when any optional file is absent or invalid. Local overrides are excluded from the release packages.
+
+| File | Size |
+| --- | --- |
+| `item-icons.png` | 252 × 1722 |
+| `reward-icons.png` | 320 × 192 |
+| `rupee.png` | 341 × 341 |
+| `background.png` | Up to 2048 × 2048 |
 
 For the native storage test, build the app first, then run from the repository root:
 

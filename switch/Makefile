@@ -2,7 +2,7 @@ include $(DEVKITPRO)/libnx/switch_rules
 
 APP_TITLE := Termina Tracker
 APP_AUTHOR := miguelfdz
-APP_VERSION := 0.4.1
+APP_VERSION := 0.4.2
 OUTPUT := dist/TerminaTracker
 
 ARCH := -march=armv8-a+crc+crypto -mtune=cortex-a57 -mtp=soft -fPIE
@@ -16,14 +16,16 @@ LD := $(CC)
 LIBS := $(PORT_LIBS) -lnx -lm
 NROFLAGS := --nacp=$(OUTPUT).nacp
 APP_ICON := assets/TerminaTracker.jpg
-NROFLAGS += --icon=$(APP_ICON)
+APP_ART := assets/public-art
+ART_FILES := $(addprefix $(APP_ART)/,background.png item-icons.png reward-icons.png rupee.png)
+NROFLAGS += --icon=$(APP_ICON) --romfsdir=$(APP_ART)
 RUNTIME := wasm-rt-impl wasm-rt-mem-impl wasm-rt-exceptions-impl
 OFILES := build/main.o build/art.o build/storage.o build/tracker.o $(addprefix build/,$(addsuffix .o,$(RUNTIME)))
 
 .PHONY: all force-package
 all: $(OUTPUT).nro
 
-$(OUTPUT).nro: $(OUTPUT).elf $(OUTPUT).nacp $(APP_ICON) force-package
+$(OUTPUT).nro: $(OUTPUT).elf $(OUTPUT).nacp $(APP_ICON) $(ART_FILES) force-package
 
 force-package:
 
